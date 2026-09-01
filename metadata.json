@@ -1,0 +1,6 @@
+{
+  "name": "StockFlow",
+  "description": "Professional cross-platform inventory, billing, POS, barcode scanning, invoicing, supplier & customer management and business management system.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
